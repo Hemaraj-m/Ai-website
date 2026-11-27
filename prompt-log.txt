@@ -1,0 +1,6 @@
+PROMPT LOG
+
+Entry 1
+Date: 2026-11-27
+Prompt: Create a personal portfolio website with Home, About, Skills, Projects and Contact pages using HTML, CSS and JS. Add a navigation bar, skill progress bars and a contact form with email validation. Use a clean, modern design.
+Notes: Built as five separate HTML pages with shared style.css and script.js. Personal details and sample project content are editable placeholders.
